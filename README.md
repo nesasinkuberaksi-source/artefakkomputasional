@@ -1,0 +1,2 @@
+# artefakkomputasional
+informatika8
